@@ -1,0 +1,45 @@
+name: Publish Portfolio Resume
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "resume/Jaskaran_Bhogal_Software_Engineering_Resume.tex"
+      - ".github/workflows/publish-resume.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Compile LaTeX resume
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: Jaskaran_Bhogal_Software_Engineering_Resume.tex
+          working_directory: resume
+          compiler: pdflatex
+
+      - name: Publish PDF to existing portfolio path
+        run: |
+          set -euo pipefail
+          test -s resume/Jaskaran_Bhogal_Software_Engineering_Resume.pdf
+          cp resume/Jaskaran_Bhogal_Software_Engineering_Resume.pdf public/JaskaranBhogalResume.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/JaskaranBhogalResume.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Update portfolio resume PDF"
+            git push
+          fi
+
+      - name: Redeploy GitHub Pages with updated PDF
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref main

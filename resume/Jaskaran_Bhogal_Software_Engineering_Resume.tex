@@ -1,0 +1,182 @@
+%-------------------------
+% Resume in LaTeX
+% Adapted from Jake Gutierrez / sb2nov resume template
+% Content: Jaskaran S. Bhogal
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{4pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+% Ensure generated PDF is machine-readable / ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item \small{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.22in, itemsep=-2pt, parsep=0pt, topsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-7pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Jaskaran S. Bhogal} \\ \vspace{2pt}
+    \small (516) 344-9595 $|$
+    \href{mailto:bhogalj03@gmail.com}{\underline{bhogalj03@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/jaskaranbhogal}{\underline{LinkedIn}} $|$
+    \href{https://github.com/jaskaranbhogal}{\underline{GitHub}} $|$
+    \href{https://jaskaranbhogal.github.io/Portfolio/}{\underline{Portfolio}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Farmingdale State College}{Farmingdale, NY}
+      {Bachelor of Science in Computer Science; GPA: 3.9}{Expected Graduation Dec 2027}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures \& Algorithms II, Software Engineering, Database Management, Operating Systems, Object-Oriented Programming, Advanced Programming}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Unadat}{New York, NY}
+      {Software Engineering Intern / Project Management}{Feb. 2025 -- May 2025}
+      \resumeItemListStart
+        \resumeItem{Led a 7-member Agile Scrum team across engineering and product, facilitating sprint ceremonies and maintaining 90\%+ sprint task completion.}
+        \resumeItem{Built a JavaScript/PHP insurance estimator using 9 customer factors, reducing quote generation time from approximately 5 minutes to under 30 seconds.}
+        \resumeItem{Developed a guided recommendation flow that analyzed 5+ user inputs to generate 3 tailored insurance coverage tiers and cost-saving recommendations.}
+      \resumeItemListEnd
+
+      \vspace{3pt}
+
+    \resumeSubheading
+      {FIRST TAEHS Robotics}{Jamaica, NY}
+      {Lead Software Engineer}{Sep. 2021 -- June 2023}
+      \resumeItemListStart
+        \resumeItem{Led 10 student engineers across software, mechanical, and electrical systems; coordinated implementation and mentored incoming team members.}
+        \resumeItem{Programmed a Java/LabVIEW-controlled pneumatic crane and claw, optimizing motor logic to improve robot movement speed by 200\%.}
+        \resumeItem{Developed a pneumatic load-sequencing algorithm that reduced battery consumption by 47\% during competition.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{LeaseGuard} $|$ \emph{\footnotesize React Native, TypeScript, Python, Django REST, SQLite, AI Vision}}{\href{https://github.com/jaskaranbhogal/LeaseGuard}{\underline{GitHub}}}
+      \resumeItemListStart
+        \resumeItem{Engineered a full-stack property-management app for iOS and Android, enabling landlords and tenants to manage rental units, schedule inspections, and track maintenance requests.}
+        \resumeItem{Integrated AI-assisted image analysis to compare inspection photos against move-in baselines, flag potential property damage, and classify findings by severity for landlord review.}
+        \resumeItem{Implemented role-based authentication, inspection review, and property condition histories using Django REST APIs, with automated frontend and backend testing.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{SoundSight} $|$ \emph{\footnotesize Next.js, TypeScript, Tailwind CSS, FastAPI, TensorFlow, YAMNet, Deepgram, ElevenLabs}}{\href{https://github.com/jaskaranbhogal/SoundSight}{\underline{GitHub}}}
+      \resumeItemListStart
+        \resumeItem{Built a digital hearing-assistance progressive web app (PWA) for Deaf and hard-of-hearing users, combining real-time captions, environmental sound alerts, and text-to-speech to support everyday communication.}
+        \resumeItem{Integrated Deepgram Nova-3 for real-time speech transcription over WebSockets, managing shared microphone sessions, interim/final captions, and secure temporary API tokens.}
+        \resumeItem{Integrated locally run TensorFlow YAMNet audio classification with FastAPI, using confidence scores and configurable thresholds to trigger prioritized in-app alerts for sirens, doorbells, and other sounds.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Receiptify} $|$ \emph{React.js, Gemini 2.5 Flash, Tailwind CSS, Supabase}}{\href{https://github.com/alfredscyriac/Receiptify}{\underline{GitHub}} $|$ \href{https://vimeo.com/1128622933}{\underline{Demo}}}
+      \resumeItemListStart
+        \resumeItem{Developed a React-based receipt management application to store and organize digital receipts and help users track spending.}
+        \resumeItem{Integrated the Gemini 2.5 Flash API to scan uploaded receipts and automatically categorize purchases such as food, dining, and entertainment.}
+        \resumeItem{Implemented secure user registration and sign-in with Supabase Authentication.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{CampusDash} $|$ \emph{JavaScript, Firebase, OpenStreetMap, Leaflet.js}}{\href{https://github.com/DilverSingh23/campus-dash}{\underline{GitHub}}}
+      \resumeItemListStart
+        \resumeItem{Engineered a campus food-delivery web application connecting students with peer dashers to streamline on-campus ordering.}
+        \resumeItem{Implemented Firebase Authentication and Cloud Firestore to manage user accounts and provide real-time order updates to customers and dashers.}
+        \resumeItem{Integrated OpenStreetMap and Leaflet.js to display interactive campus maps for location-based vendor selection and delivery tracking.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C++, JavaScript, TypeScript, HTML/CSS} \\
+     \textbf{Frameworks \& Libraries}{: React.js, React Native, Next.js, Django, FastAPI, Node.js, Tailwind CSS, Spring Boot} \\
+     \textbf{Databases}{: MongoDB, PostgreSQL, MySQL, Firebase, Supabase} \\
+     \textbf{Developer Tools}{: Git, GitHub Actions, Figma, LabVIEW}
+    }}
+ \end{itemize}
+
+\end{document}
