@@ -2,6 +2,24 @@ import ScrollReveal from "./ScrollReveal.jsx"
 
 import ProjectCard from "./ProjectCard.jsx"
 
+import arcade1 from "../assets/projects/arcade-login.webp"
+import arcade2 from "../assets/projects/arcade-home.webp"
+import arcade3 from "../assets/projects/arcade-pong.webp"
+import arcade4 from "../assets/projects/arcade-pacman.webp"
+import arcade5 from "../assets/projects/arcade-tetris.webp"
+import arcade6 from "../assets/projects/arcade-snake.webp"
+import arcade7 from "../assets/projects/arcade-space-invaders.webp"
+import arcade8 from "../assets/projects/arcade-blackjack.webp"
+import arcade9 from "../assets/projects/arcade-breakout.webp"
+import arcade10 from "../assets/projects/arcade-bomberman.webp"
+import arcade11 from "../assets/projects/arcade-dig-dug.webp"
+import arcade12 from "../assets/projects/arcade-sample-home.png"
+import arcade13 from "../assets/projects/arcade-sample-home-summary-and-recent-activity.png"
+import arcade14 from "../assets/projects/arcade-sample-leaderboards.png"
+import arcade15 from "../assets/projects/arcade-sample-profile.png"
+import arcade16 from "../assets/projects/arcade-sample-statistics.png"
+import arcade17 from "../assets/projects/arcade-sample-statistics-match-history.png"
+
 import leaseguard1 from "../assets/projects/leaseguard-desktop-home.webp"
 import leaseguard2 from "../assets/projects/leaseguard-desktop-properties.webp"
 import leaseguard3 from "../assets/projects/leaseguard-desktop-maintenance.webp"
@@ -81,7 +99,8 @@ function Projects() {
         "Maven",
         "JUnit"
       ],
-      "images": [],
+      "images": [arcade1, arcade2, arcade3, arcade4, arcade5, arcade6, arcade7, arcade8, arcade9, arcade10, arcade11, arcade12, arcade13, arcade14, arcade15, arcade16, arcade17],
+      "imageCaptions": ["Player login","Game library","Pong · Mode selection","Pac-Man · Mode selection","Tetris · Gameplay","Snake · Main menu","Space Invaders · Main menu","Blackjack · Mode selection","Breakout · Gameplay","Bomberman · Gameplay","Dig Dug · Gameplay","Sample data · Home","Sample data · Summary and recent activity","Sample data · Leaderboards","Sample data · Player profile","Sample data · Statistics","Sample data · Match history"],
       "github": "https://github.com/jaskaranbhogal/ArcadeFrenzy"
     },
 
