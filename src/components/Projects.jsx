@@ -2,6 +2,21 @@ import ScrollReveal from "./ScrollReveal.jsx"
 
 import ProjectCard from "./ProjectCard.jsx"
 
+import leaseguard1 from "../assets/projects/leaseguard-desktop-home.webp"
+import leaseguard2 from "../assets/projects/leaseguard-desktop-properties.webp"
+import leaseguard3 from "../assets/projects/leaseguard-desktop-maintenance.webp"
+import leaseguard4 from "../assets/projects/leaseguard-desktop-history.webp"
+import leaseguard5 from "../assets/projects/leaseguard-desktop-comparison.webp"
+import leaseguard6 from "../assets/projects/leaseguard-desktop-notifications.webp"
+import leaseguard7 from "../assets/projects/leaseguard-mobile-home.webp"
+import leaseguard8 from "../assets/projects/leaseguard-mobile-inspection.webp"
+import leaseguard9 from "../assets/projects/leaseguard-mobile-history.webp"
+import leaseguard10 from "../assets/projects/leaseguard-mobile-baseline.webp"
+import soundsight1 from "../assets/projects/1791860363558.jpeg"
+import soundsight2 from "../assets/projects/1791860363526.jpeg"
+import soundsight3 from "../assets/projects/1791860363564.jpeg"
+import soundsight4 from "../assets/projects/1791860363586.jpeg"
+
 import receiptify1 from "../assets/projects/receiptify1.png"
 import receiptify2 from "../assets/projects/receiptify2.png"
 import receiptify3 from "../assets/projects/receiptify3.png"
@@ -34,7 +49,8 @@ function Projects() {
         "Gemini",
         "Cloudinary"
       ],
-      "images": [],
+      "images": [leaseguard1, leaseguard2, leaseguard3, leaseguard4, leaseguard5, leaseguard6, leaseguard7, leaseguard8, leaseguard9, leaseguard10],
+      "imageCaptions": ["Desktop · Landlord dashboard","Desktop · Properties and map","Desktop · Nearby professionals","Desktop · Condition history","Desktop · Photo comparison","Desktop · Notifications","Mobile · Tenant dashboard","Mobile · Guided inspection","Mobile · Unit history","Mobile · Move-in baseline"],
       "github": "https://github.com/jaskaranbhogal/LeaseGuard"
     },
     {
@@ -50,7 +66,8 @@ function Projects() {
         "Deepgram",
         "ElevenLabs"
       ],
-      "images": [],
+      "images": [soundsight1, soundsight2, soundsight3, soundsight4],
+      "imageCaptions": ["Main page","Recent activity","Live captions","Text-to-speech"],
       "github": "https://github.com/jaskaranbhogal/SoundSight"
     },
     {

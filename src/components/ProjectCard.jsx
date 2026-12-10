@@ -75,7 +75,7 @@ function ProjectCard({ project }) {
               <motion.img
                 key={currentImage}
                 src={project.images[currentImage]}
-                alt={`${project.title} screenshot ${currentImage + 1}`}
+                alt={project.imageCaptions?.[currentImage] ? `${project.title} — ${project.imageCaptions[currentImage]}` : `${project.title} screenshot ${currentImage + 1}`}
                 custom={direction}
                 variants={imageVariants}
                 initial="enter"
@@ -100,6 +100,12 @@ function ProjectCard({ project }) {
                 className="absolute inset-0 h-full w-full cursor-grab select-none object-contain active:cursor-grabbing"
               />
             </AnimatePresence>
+
+            {project.imageCaptions?.[currentImage] && (
+              <div className="absolute left-3 top-3 z-10 max-w-[70%] rounded-full bg-black/80 px-3 py-1 text-xs text-white md:left-4 md:top-4 md:text-sm">
+                {project.imageCaptions[currentImage]}
+              </div>
+            )}
 
             {/* Image Counter */}
             <div className="absolute right-3 top-3 z-10 rounded-full bg-black/70 px-3 py-1 text-xs text-white md:right-4 md:top-4 md:text-sm">
