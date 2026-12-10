@@ -33,8 +33,8 @@ function About() {
               <p>
                 My experience ranges from developing web applications and
                 working with APIs and databases to leading engineering teams.
-                I've worked as a Software Engineering and Project Management
-                intern and previously served as a Lead Software Engineer for a
+                I've worked as a Software Engineer
+                intern and previously served as a Software Engineer for a
                 robotics team, where I worked with both software and hardware.
               </p>
   

@@ -46,11 +46,11 @@ function Experience() {
                       </h3>
 
                       <p className="mt-3 text-xl font-semibold text-sky-400">
-                        Software Engineering Intern / Project Management
+                        Software Engineer Intern
                       </p>
 
                       <p className="mt-2 italic text-gray-400">
-                        February 2025 - May 2025
+                        February 2025 - May 2025 · New York, NY
                       </p>
                     </div>
 
@@ -63,10 +63,7 @@ function Experience() {
                       <span className="text-sky-400">•</span>
 
                       <span>
-                        Led a 7-member cross-functional Agile Scrum team of 4 engineers and 3 product
-                        team members, facilitating sprint planning, daily standups, and retrospectives
-                        while maintaining 90%+ sprint task completion and supporting timely project
-                        delivery.
+                        Led a 7-member Agile Scrum team across engineering and product, facilitating sprint ceremonies and maintaining 90%+ sprint task completion.
                       </span>
                     </li>
 
@@ -74,10 +71,7 @@ function Experience() {
                       <span className="text-sky-400">•</span>
 
                       <span>
-                        Developed an interactive insurance calculator using HTML/CSS, JavaScript, and
-                        PHP that analyzed 9 user factors to generate personalized premium estimates and
-                        coverage options, reducing estimate generation time from approximately 5 minutes
-                        to under 30 seconds.
+                        Built a JavaScript/PHP insurance estimator using 9 customer factors, reducing quote generation time from approximately 5 minutes to under 30 seconds.
                       </span>
                     </li>
 
@@ -85,10 +79,7 @@ function Experience() {
                       <span className="text-sky-400">•</span>
 
                       <span>
-                        Implemented a goal-oriented user journey that analyzed 5+ customer inputs to
-                        automatically generate 3 personalized coverage tiers, custom coverage estimates,
-                        and actionable recommendations for reducing insurance costs and improving
-                        financial decision-making.
+                        Developed a guided recommendation flow that analyzed 5+ user inputs to generate 3 tailored insurance coverage tiers and cost-saving recommendations.
                       </span>
                     </li>
 
@@ -122,11 +113,11 @@ function Experience() {
                       </h3>
 
                       <p className="mt-3 text-xl font-semibold text-sky-400">
-                        Lead Software Engineer
+                        Software Engineer
                       </p>
 
                       <p className="mt-2 italic text-gray-400">
-                        September 2021 - June 2023
+                        September 2021 - June 2023 · Jamaica, NY
                       </p>
                     </div>
 
@@ -139,9 +130,7 @@ function Experience() {
                       <span className="text-sky-400">•</span>
 
                       <span>
-                        Led a team of 10 student engineers across software, mechanical, electrical, and
-                        pneumatics disciplines, overseeing project coordination, task delegation, and
-                        team development.
+                        Led 10 student engineers across software, mechanical, and electrical systems; coordinated implementation and mentored incoming team members.
                       </span>
                     </li>
 
@@ -149,9 +138,7 @@ function Experience() {
                       <span className="text-sky-400">•</span>
 
                       <span>
-                        Engineered a pneumatics-driven crane/claw mechanism by programming the robot in
-                        Java and LabVIEW, optimizing motor control logic and wiring to achieve a 200%
-                        increase in robot movement speed.
+                        Programmed a Java/LabVIEW-controlled pneumatic crane and claw, optimizing motor logic to improve robot movement speed by 200%.
                       </span>
                     </li>
 
@@ -159,18 +146,7 @@ function Experience() {
                       <span className="text-sky-400">•</span>
 
                       <span>
-                        Developed a custom timing algorithm for the pneumatics system load-up sequence,
-                        reducing battery consumption by 47% and extending operational runtime during
-                        competition.
-                      </span>
-                    </li>
-
-                    <li className="flex gap-3">
-                      <span className="text-sky-400">•</span>
-
-                      <span>
-                        Mentored the incoming student team on robot programming architecture, codebase
-                        structure, and best practices to support continuity and efficient onboarding.
+                        Developed a pneumatic load-sequencing algorithm that reduced battery consumption by 47% during competition.
                       </span>
                     </li>
 

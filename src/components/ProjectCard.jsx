@@ -63,6 +63,7 @@ function ProjectCard({ project }) {
     <div className="overflow-hidden rounded-3xl border border-gray-800 bg-zinc-900/60">
 
       {/* Image Carousel */}
+      {project.images.length > 0 && (
       <div className="relative flex h-[300px] items-center justify-center overflow-hidden border-b border-gray-800 bg-zinc-950 md:h-[500px]">
 
         {project.images.length > 0 ? (
@@ -144,19 +145,11 @@ function ProjectCard({ project }) {
             )}
 
           </>
-        ) : (
-          <div className="text-center text-gray-500">
-            <p className="text-lg font-medium">
-              Project Screenshot
-            </p>
-
-            <p className="mt-2 text-sm">
-              Images will be added later
-            </p>
-          </div>
-        )}
+        ) : null}
 
       </div>
+
+      )}
 
       {/* Project Information */}
       <div className="p-8 md:p-10">

@@ -22,6 +22,53 @@ import docdiscovery4 from "../assets/projects/docdiscovery4.png"
 function Projects() {
   const projects = [
     {
+      "title": "LeaseGuard",
+      "description": "Full-stack property management application for web, iOS, and Android with guided inspections, maintenance requests, role-specific workflows, Gemini vision analysis, private Cloudinary storage, Firebase authentication, and MongoDB-backed Django APIs.",
+      "tech": [
+        "React Native",
+        "TypeScript",
+        "Python",
+        "Django",
+        "MongoDB",
+        "Firebase",
+        "Gemini",
+        "Cloudinary"
+      ],
+      "images": [],
+      "github": "https://github.com/jaskaranbhogal/LeaseGuard"
+    },
+    {
+      "title": "SoundSight",
+      "description": "Hearing-assistance progressive web app for Deaf and hard-of-hearing users, combining real-time captions with Deepgram Nova-3, environmental sound alerts through TensorFlow YAMNet and FastAPI, and text-to-speech.",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "FastAPI",
+        "TensorFlow",
+        "YAMNet",
+        "Deepgram",
+        "ElevenLabs"
+      ],
+      "images": [],
+      "github": "https://github.com/jaskaranbhogal/SoundSight"
+    },
+    {
+      "title": "Arcade Frenzy",
+      "description": "JavaFX desktop arcade platform with nine games, player accounts, high scores and statistics. Co-developed Pong and Pac-Man, including collision physics, AI opponents, ghost pathfinding and maze progression. A Spring Boot REST backend with Azure SQL persists player data and scores over HTTPS.",
+      "tech": [
+        "Java",
+        "JavaFX",
+        "Spring Boot",
+        "Azure SQL",
+        "Maven",
+        "JUnit"
+      ],
+      "images": [],
+      "github": "https://github.com/jaskaranbhogal/ArcadeFrenzy"
+    },
+
+    {
       title: "Receiptify",
 
       description:
