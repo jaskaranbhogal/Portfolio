@@ -181,6 +181,12 @@ function ProjectCard({ project }) {
           {project.description}
         </p>
 
+        {project.bullets?.length > 0 && (
+          <ul className="mt-4 max-w-4xl list-disc space-y-2 pl-6 text-base leading-7 text-gray-400">
+            {project.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+          </ul>
+        )}
+
         {/* Links */}
         <div className="mt-8 flex flex-wrap gap-4">
 

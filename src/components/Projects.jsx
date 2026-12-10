@@ -2,6 +2,11 @@ import ScrollReveal from "./ScrollReveal.jsx"
 
 import ProjectCard from "./ProjectCard.jsx"
 
+import driveralert1 from "../assets/projects/driveralert-dashboard.webp"
+import driveralert2 from "../assets/projects/driveralert-drowsiness-warning.webp"
+import driveralert3 from "../assets/projects/driveralert-calibration.webp"
+import driveralert4 from "../assets/projects/driveralert-analytics.webp"
+
 import arcade1 from "../assets/projects/arcade-login.webp"
 import arcade2 from "../assets/projects/arcade-home.webp"
 import arcade3 from "../assets/projects/arcade-pong.webp"
@@ -87,6 +92,21 @@ function Projects() {
       "images": [soundsight1, soundsight2, soundsight3, soundsight4],
       "imageCaptions": ["Main page","Recent activity","Live captions","Text-to-speech"],
       "github": "https://github.com/jaskaranbhogal/SoundSight"
+    },
+    {
+      "title": "DriverAlert",
+      "description": "A local Java desktop research prototype for real-time monitoring of observable driver drowsiness and inattention indicators, co-developed for CSC311 Advanced Programming.",
+      "bullets": [
+        "Integrated OpenCV, YuNet and Face Mesh V2 through local ONNX inference, with a Haar/LBF fallback for facial landmark tracking on webcam and recorded video.",
+        "Implemented calibrated eye and mouth aspect ratios (EAR/MAR), prolonged eye-closure warnings, potential yawn detection, head pose and gaze monitoring.",
+        "Built live JavaFX analytics with PERCLOS, blink metrics, fatigue-indicator scoring and configurable audible warnings.",
+        "Supported local session history, event timelines, session comparisons and CSV, JSON and HTML exports without storing camera footage."
+      ],
+      "tech": ["Java", "JavaFX", "OpenCV", "JavaCV", "ONNX Runtime", "Maven", "JUnit"],
+      "images": [driveralert1, driveralert2, driveralert3, driveralert4],
+      "imageCaptions": ["Live monitoring dashboard", "Prolonged eye-closure warning", "Calibration and settings", "Real-time analytics"],
+      "github": "https://github.com/jaskaranbhogal/DriverAlert",
+      "demo": "https://youtu.be/pmUFbyzfmEA"
     },
     {
       "title": "Arcade Frenzy",
