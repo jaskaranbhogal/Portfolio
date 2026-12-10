@@ -105,8 +105,7 @@ function Projects() {
       "tech": ["Java", "JavaFX", "OpenCV", "JavaCV", "ONNX Runtime", "Maven", "JUnit"],
       "images": [driveralert1, driveralert2, driveralert3, driveralert4],
       "imageCaptions": ["Live monitoring dashboard", "Prolonged eye-closure warning", "Calibration and settings", "Real-time analytics"],
-      "github": "https://github.com/jaskaranbhogal/DriverAlert",
-      "demo": "https://youtu.be/pmUFbyzfmEA"
+      "github": "https://github.com/jaskaranbhogal/DriverAlert"
     },
     {
       "title": "Arcade Frenzy",
